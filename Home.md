@@ -1,3 +1,5 @@
 **rbx.lua** is a simple to use Roblox API wrapper written in Lua for the Luvit runtime. Here, you'll find documentation on how to install and get yourself up and running!
 
-Reading this should get your main questions answered, but if you happen to be experiencing any issues with stuff like bugs or similar please report to our [https://discord.gg/5ssrpQc](discord server).
+Reading this should get your main questions answered, but if you happen to be experiencing any issues with stuff like bugs or unanswered questions please report to our [discord server.](https://discord.gg/5ssrpQc)
+
+## Pages
