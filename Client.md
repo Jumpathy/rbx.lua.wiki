@@ -1,8 +1,11 @@
+The client is the starting place for every function specified below. The previous page will help you get a client object set up!
+
 ## Properties
 
 | Name | Type | Description|
 |-|-|:-:|
 | userId | int | The currently authorized user's id _(Not set if not authorized)_ |
+| on | function | Register a callback to a specified event. |
 | user | table | A table of functions for the current user. |
 | group | table | A table of functions for the current user's groups. |
 | game | table | A table of functions for the current user's games. |
