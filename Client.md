@@ -36,7 +36,7 @@ end)
 
 client:run(".ROBLOSECURITY HERE");
 ```
-## Properties
+## Client Properties
 
 | Name | Type | Description|
 |-|-|:-:|
@@ -47,7 +47,7 @@ client:run(".ROBLOSECURITY HERE");
 | game | table | A table of functions for the current user's games. |
 | functions | table | A table of standard-purpose functions. |
 
-## Client Methods List
+## Client Methods
 ### Events
 Events are set-up to have cause and effect actions, such as when a group is shouted to call a function with that shout. Currently, as of release events are not stable enough to have documentation and functionality. As of release, there are three events. The events system was inspired by [Discordia](https://github.com/SinisterRectus/Discordia/wiki/Events).
 
@@ -63,6 +63,9 @@ The ready event is called when your client is loaded, you cannot run any of the 
 
 **Arguments** 
 - `Callback (function)`
+
+**Calls function with**
+- `(void)`
 
 **Example Usage**
 ```lua
@@ -84,6 +87,9 @@ client:on("wallPost",123456,function(post)
      p(post);
 end)
 ```
+
+**Calls function with**
+- `Post (table)`
 
 **Example response**
 ```json
@@ -114,6 +120,9 @@ client:on("shout",123456,function(shout)
      p(shout)
 end)
 ```
+
+**Calls function with**
+- `Shout (table)`
 
 **Example response**
 ```json
