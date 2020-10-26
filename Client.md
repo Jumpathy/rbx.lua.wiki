@@ -12,7 +12,91 @@ The client is the starting place for every function specified below. The previou
 | functions | table | A table of standard-purpose functions. |
 
 ## Client Methods List
+### Events
+Events are set-up to have cause and effect actions, such as when a group is shouted to call a function with that shout. Currently, as of release events are not stable enough to have documentation and functionality. As of release, there are three events. The events system was inspired by [Discordia](https://github.com/SinisterRectus/Discordia/wiki/Events).
+
+Example:
+```lua
+client:on("ready",function()
+     print("loaded!");
+end)
+```
+
+### ready
+The ready event is called when your client is loaded, you cannot run any of the functions until your client is loaded.
+
+**Arguments** 
+- `Callback (function)`
+
+**Example**
+```lua
+client:on("ready",function()
+     print("loaded!");
+end)
+```
+
+### wallPost
+You can register a callback for when a post is made on a specified group wall. There is a ten-second delay to avoid rate-limiting.
+
+**Arguments**
+- `GroupId (int/string)`
+- `Callback (function)`
+
+**Example Usage**
+```lua
+client:on("wallPost",123456,function(post)
+     p(post);
+end)
+```
+
+**Example response**
+```json
+{
+  "id": 0,
+  "poster": {
+    "buildersClubMembershipType": "None",
+    "userId": 0,
+    "username": "string",
+    "displayName": "string"
+  },
+  "body": "string",
+  "created": "2020-10-26T11:59:44.632Z",
+  "updated": "2020-10-26T11:59:44.632Z"
+}
+```
+
+### shout
+You can register a callback for when a shout is made on a specified group. There is a ten-second delay to avoid rate-limiting.
+
+**Arguments**
+- `GroupId (int/string) `
+- `Callback (function)`
+
+**Example Usage**
+```lua
+client:on("shout",123456,function(shout)
+     p(shout)
+end)
+```
+
+**Example response**
+```json
+{
+  "body": "string",
+  "poster": {
+    "buildersClubMembershipType": "None",
+    "userId": 0,
+    "username": "string",
+    "displayName": "string"
+  },
+  "created": "2020-10-26T11:59:44.351Z",
+  "updated": "2020-10-26T11:59:44.351Z"
+}
+```
+
 ### User
+"User" is an internal function table generated when you initialize the client. This contains all of the functions below, but if you don't provide an account cookie when making the client it will not have the authorized functions.
+
 |Method Name|Type|Description|Requires authorization| 
 |----------|:-------------:|:-------------: | :-----:|
 | currentAuthenticated | function | The currently authorized user's information. | ✔️ 
@@ -42,6 +126,8 @@ The client is the starting place for every function specified below. The previou
 | isFriendsWith | function | Allows you to check if a user is friends with another user. | ❌
 
 ### Group
+"Group" is an internal function table generated when you initialize the client. This contains all of the functions below, but if you don't provide an account cookie when making the client it will not have the authorized functions.
+
 |Method Name|Type|Description|Requires authorization| 
 |----------|:-------------:|:-------------: | :-----:|
 | shout | function | Shouts a message to the group's wall. | ✔️
@@ -59,6 +145,8 @@ The client is the starting place for every function specified below. The previou
 | getRoleId | function | Returns the raw roleId of the specified rank in a group. |❌
 
 ### Game
+"Game" is an internal function table generated when you initialize the client. This contains all of the functions below, but if you don't provide an account cookie when making the client it will not have the authorized functions.
+
 |Method Name|Type|Description|Requires authorization| 
 |----------|:-------------:|:-------------: | :-----:|
 | createDeveloperProduct | function | Creates a developer product for the specified game. | ✔️ 
