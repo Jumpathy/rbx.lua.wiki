@@ -1,5 +1,41 @@
-The client is the starting place for every function specified below. The previous page will help you get a client object set up!
+The client is the starting place for every function specified below. Check out the [Installation](https://github.com/iiToxicity/rbx.lua/wiki/Installation) page to get the dependencies installed.
 
+## Setup
+### Start by requiring the main module.
+```lua
+local roblox = require("Roblox");
+```
+### Generate a client
+```lua
+local client = roblox.client();
+```
+### Register your events (if needed)
+```lua
+client:on("ready",function()
+    print("ready");
+end)
+```
+### Run the client to start it
+**Arguments**
+- Account cookie (string) or (void)
+
+The account cookie can be found in your browser under "_.ROBLOSECURITY_", you'll have to google how to get your cookie though. I'd recommend not using your main account for this and creating an alternate account. If you don't provide a cookie when you run it, it'll just give you all the functions that don't require authorization.
+
+```lua
+client:run("COOKIE") 
+```
+
+**Example usage**
+```lua
+local roblox = require("rbx.lua");
+local client = roblox.client();
+
+client:on("ready",function()
+    print("ready");
+end)
+
+client:run(".ROBLOSECURITY HERE");
+```
 ## Properties
 
 | Name | Type | Description|
@@ -15,7 +51,7 @@ The client is the starting place for every function specified below. The previou
 ### Events
 Events are set-up to have cause and effect actions, such as when a group is shouted to call a function with that shout. Currently, as of release events are not stable enough to have documentation and functionality. As of release, there are three events. The events system was inspired by [Discordia](https://github.com/SinisterRectus/Discordia/wiki/Events).
 
-Example:
+**Example Usage**
 ```lua
 client:on("ready",function()
      print("loaded!");
@@ -28,7 +64,7 @@ The ready event is called when your client is loaded, you cannot run any of the 
 **Arguments** 
 - `Callback (function)`
 
-**Example**
+**Example Usage**
 ```lua
 client:on("ready",function()
      print("loaded!");
@@ -72,7 +108,7 @@ You can register a callback for when a shout is made on a specified group. There
 - `GroupId (int/string) `
 - `Callback (function)`
 
-**Example Usage**
+**Example**
 ```lua
 client:on("shout",123456,function(shout)
      p(shout)
