@@ -52,7 +52,7 @@ This function will block the specified user from making communications with you.
 local success,response = client.user.blockUser("ROBLOX");
 ```
 
-**Returns**: boolean,table or NIL
+**Returns**: boolean,table or nil
 
 ---
 
@@ -69,7 +69,7 @@ This function will make you follow the specified user.
 local success,response = client.user.followUser("ROBLOX");
 ```
 
-**Returns**: boolean,table or NIL
+**Returns**: boolean,table or nil
 
 ---
 
@@ -86,7 +86,7 @@ This function will make you unfollow the specified user.
 local success,response = client.user.unfollowUser("ROBLOX");
 ```
 
-**Returns**: boolean,table or NIL
+**Returns**: boolean,table or nil
 
 ---
 
@@ -99,7 +99,7 @@ This function will return a table of the currently authenticated user's online f
 local success,response = client.user.getOnlineFriends()
 ```
 
-**Returns**: boolean,table or NIL
+**Returns**: boolean,table or nil
 
 ---
 
@@ -116,7 +116,7 @@ This function will make you send a friend request to the specified user.
 local success,response = client.user.sendFriendRequest("ROBLOX");
 ```
 
-**Returns**: boolean,table or NIL
+**Returns**: boolean,table or nil
 
 ---
 
@@ -133,7 +133,7 @@ This function will accept the specified user's friend request if it's pending.
 local success,response = client.user.acceptFriendRequest("ROBLOX");
 ```
 
-**Returns**: boolean,table or NIL
+**Returns**: boolean,table or nil
 
 ---
 
@@ -150,7 +150,7 @@ This function will decline the specified user's friend request if it's pending.
 local success,response = client.user.declineFriendRequest("ROBLOX");
 ```
 
-**Returns**: boolean,table or NIL
+**Returns**: boolean,table or nil
 
 ---
 
@@ -163,7 +163,7 @@ This function will decline all pending friend requests for the authorized user.
 local success,response = client.user.declineAllFriendRequests()
 ```
 
-**Returns**: boolean,table or NIL
+**Returns**: boolean,table or nil
 
 ---
 
@@ -193,7 +193,7 @@ local friendRequests = client.user.getFriendRequestList();
 p(friendRequests.getPage()) --> formatted table or a blank table
 ```
 
-**Returns**: [page](https://github.com/iiToxicity/rbx.lua/wiki/Page) or NIL
+**Returns**: [page](https://github.com/iiToxicity/rbx.lua/wiki/Page) or nil
 
 ---
 
@@ -213,7 +213,7 @@ local info = client.user.getUser("ROBLOX");
 print(info.name);
 ```
 
-**Returns**: table or NIL
+**Returns**: table or nil
 
 ---
 
@@ -233,7 +233,7 @@ if(success) then
 end
 ```
 
-**Returns**: success,table or NIL
+**Returns**: success,table or nil
 
 ---
 
@@ -251,7 +251,7 @@ local status = client.user.getStatus("ROBLOX");
 print(status)
 ```
 
-**Returns**: string or NIL
+**Returns**: string or nil
 
 ---
 
@@ -269,7 +269,7 @@ local description = client.user.getDescription("ROBLOX");
 print(description)
 ```
 
-**Returns**: string or NIL
+**Returns**: string or nil
 
 ---
 
@@ -287,7 +287,7 @@ local success,friends = client.user.getFriendsList("ROBLOX");
 p(friends);
 ```
 
-**Returns**: table or NIL
+**Returns**: table or nil
 
 ---
 
@@ -305,7 +305,7 @@ local followers = client.user.getFollowersList("ROBLOX");
 p(followers.getPage()); --> giant formatted table (limited to 100 per page)
 ```
 
-**Returns**: [page](https://github.com/iiToxicity/rbx.lua/wiki/Page) or NIL
+**Returns**: [page](https://github.com/iiToxicity/rbx.lua/wiki/Page) or nil
 
 ---
 
@@ -323,7 +323,7 @@ local following = client.user.getFollowingList("builderman");
 p(following.getPage()); --> giant formatted table (limited to 100 per page)
 ```
 
-**Returns**: [page](https://github.com/iiToxicity/rbx.lua/wiki/Page) or NIL
+**Returns**: [page](https://github.com/iiToxicity/rbx.lua/wiki/Page) or nil
 
 ---
 
@@ -341,7 +341,7 @@ local followerCount = client.user.getFollowerCount("builderman");
 print(followerCount);
 ```
 
-**Returns**: integer or NIL
+**Returns**: integer or nil
 
 ---
 
@@ -359,7 +359,7 @@ local followingCount = client.user.getFollowingCount("builderman");
 print(followingCount);
 ```
 
-**Returns**: integer or NIL
+**Returns**: integer or nil
 
 ---
 
@@ -377,7 +377,7 @@ local friendsCount = client.user.getFriendsCount("ReeseMcBlox");
 print(friendsCount);
 ```
 
-**Returns**: integer or NIL
+**Returns**: integer or nil
 
 ---
 
@@ -395,7 +395,7 @@ local pastNames = client.user.getPastNames(85382088); --> Fierzaa's past names (
 p(pastNames.getPage());
 ```
 
-**Returns**: [page](https://github.com/iiToxicity/rbx.lua/wiki/Page) or NIL
+**Returns**: [page](https://github.com/iiToxicity/rbx.lua/wiki/Page) or nil
 
 ---
 
@@ -413,4 +413,4 @@ local names = client.user.searchUsernames("roblox");
 p(names.getPage());
 ```
 
-**Returns**: [page](https://github.com/iiToxicity/rbx.lua/wiki/Page)or NIL
+**Returns**: [page](https://github.com/iiToxicity/rbx.lua/wiki/Page) or nil
