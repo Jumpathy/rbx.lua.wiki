@@ -6,9 +6,7 @@ Sample:
 local success,response = client.group.shout(123456,"hello world!");
 ```
 
-# Methods
-
-## Authorized Methods:
+# Authorized Methods
 
 ### shout(groupId,message)
 
@@ -194,7 +192,7 @@ local success,response = client.group.deleteWallPostsByUser(123456,"ROBLOX");
 
 ----
 
-### rankUser(groupId,rank)
+### rankUser(groupId,userId,rank)
 
 | Name | Type |
 |-|-|
@@ -212,6 +210,8 @@ local success, response = client.group.rankUser(123456,"ROBLOX",52); --> Ranks R
 **Returns**: boolean,table or NIL
 
 ----
+
+# Non-authorized methods
 
 ### getUsers(groupId)
 
