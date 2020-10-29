@@ -1,7 +1,7 @@
 # About
 The group table is a methods table of the [client](https://github.com/iiToxicity/rbx.lua/wiki/Client).
 
-Sample:
+**Example:**
 ```lua
 local success,response = client.group.shout(123456,"hello world!");
 ```
