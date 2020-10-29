@@ -176,24 +176,40 @@ local success,response = client.group.deleteWallPostsByUser(123456,"ROBLOX");
 
 ----
 
-
-
-## Non-Authorized Methods:
-
-### getRoles(groupId)
+### deleteWallPostsByUser(groupId,userId)
 
 | Name | Type |
 |-|-|
 | groupId | string/integer |
+| userId | string/integer |
 
-This function will returns all the roles a specified group has.
+This function will delete all posts by the specified user from the group wall. If the user does not exist, it will cancel out and return nothing.
 
 **Sample**
 ```lua
-local roles = client.group.getRoles(123456);
+local success,response = client.group.deleteWallPostsByUser(123456,"ROBLOX");
 ```
 
-**Returns**: table
+**Returns**: boolean,table or NIL
+
+----
+
+### rankUser(groupId,rank)
+
+| Name | Type |
+|-|-|
+| groupId | string/integer |
+| userId | string/integer |
+| rank | string/integer |
+
+This function ranks a user in the specified group to the desired rank. You do not need to get the RoleId, the system does it automatically.
+
+**Sample**
+```lua
+local success, response = client.group.rankUser(123456,"ROBLOX",52); --> Ranks ROBLOX in a group with the ID "123456" to "52"
+```
+
+**Returns**: boolean,table or NIL
 
 ----
 
