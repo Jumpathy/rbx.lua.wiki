@@ -176,6 +176,8 @@ local success,response = client.group.deleteWallPostsByUser(123456,"ROBLOX");
 
 ----
 
+
+
 ## Non-Authorized Methods:
 
 ### getRoles(groupId)
