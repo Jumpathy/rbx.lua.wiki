@@ -193,7 +193,7 @@ local friendRequests = client.user.getFriendRequestList();
 p(friendRequests.getPage()) --> formatted table or a blank table
 ```
 
-**Returns**: [page](https://github.com/iiToxicity/rbx.lua/wiki/Page) or nil
+**Returns**: [Page](https://github.com/iiToxicity/rbx.lua/wiki/Page) or nil
 
 ---
 
@@ -305,7 +305,7 @@ local followers = client.user.getFollowersList("ROBLOX");
 p(followers.getPage()); --> giant formatted table (limited to 100 per page)
 ```
 
-**Returns**: [page](https://github.com/iiToxicity/rbx.lua/wiki/Page) or nil
+**Returns**: [Page](https://github.com/iiToxicity/rbx.lua/wiki/Page) or nil
 
 ---
 
@@ -323,7 +323,7 @@ local following = client.user.getFollowingList("builderman");
 p(following.getPage()); --> giant formatted table (limited to 100 per page)
 ```
 
-**Returns**: [page](https://github.com/iiToxicity/rbx.lua/wiki/Page) or nil
+**Returns**: [Page](https://github.com/iiToxicity/rbx.lua/wiki/Page) or nil
 
 ---
 
@@ -395,7 +395,7 @@ local pastNames = client.user.getPastNames(85382088); --> Fierzaa's past names (
 p(pastNames.getPage());
 ```
 
-**Returns**: [page](https://github.com/iiToxicity/rbx.lua/wiki/Page) or nil
+**Returns**: [Page](https://github.com/iiToxicity/rbx.lua/wiki/Page) or nil
 
 ---
 
@@ -413,4 +413,4 @@ local names = client.user.searchUsernames("roblox");
 p(names.getPage());
 ```
 
-**Returns**: [page](https://github.com/iiToxicity/rbx.lua/wiki/Page) or nil
+**Returns**: [Page](https://github.com/iiToxicity/rbx.lua/wiki/Page) or nil
