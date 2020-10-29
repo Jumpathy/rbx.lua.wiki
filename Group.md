@@ -1,5 +1,5 @@
 # About
-The group table is a methods table of the [client](https://github.com/iiToxicity/rbx.lua/wiki/Client).
+The group table is a methods table of the [client](https://github.com/iiToxicity/rbx.lua/wiki/Client), it allows you to modify your groups, and view some of their statistics or other details.
 
 **Example**
 ```lua
