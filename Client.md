@@ -184,6 +184,7 @@ end)
 | exileUser | function | Exiles a specified user from the specified group. | ✔️
 | deleteWallPost | function | Deletes a specified post on the specified group's wall. | ✔️
 | deleteWallPostsByUser | function | Deletes all posts by a specified user in a specified group's wall. | ✔️
+| rankUser | function | Ranks a specified user to your desired role. | ✔️
 | getRoles| function | Returns a list of roles the specified group has. | ❌
 | getUsers | function | Returns a [page](https://github.com/iiToxicity/rbx.lua/wiki/Page) object full of all the specified group's members. | ❌
 | getWall | function | Returns a [page](https://github.com/iiToxicity/rbx.lua/wiki/Page) object full of all the specified group's wall messages. |❌
