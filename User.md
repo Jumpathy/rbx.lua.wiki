@@ -1,5 +1,5 @@
 # About
-The user table is a methods table of the [client](https://github.com/iiToxicity/rbx.lua/wiki/Client).
+The user table is a methods table of the [client](https://github.com/iiToxicity/rbx.lua/wiki/Client), it allows you to essentially to do most things a regular site user could do but through code.
 
 **Example**
 ```lua
