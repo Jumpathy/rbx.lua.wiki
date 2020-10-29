@@ -168,7 +168,6 @@ end)
 | getFriendsCount | function | Returns the number of friends the specified user has. | ❌
 | getPastNames | function | Returns a [page](https://github.com/iiToxicity/rbx.lua/wiki/Page) object full of the past names the specified user has had. | ❌
 | searchUsernames | function | Allows you to search Roblox for usernames | ❌
-| isFriendsWith | function | Allows you to check if a user is friends with another user. | ❌
 
 ### Group
 "Group" is an internal function table generated when you initialize the client. This contains all of the functions below, but if you don't provide an account cookie when making the client it will not have the authorized functions.
