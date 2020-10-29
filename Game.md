@@ -1,5 +1,5 @@
 # About
-The game table is a methods table of the [client](https://github.com/iiToxicity/rbx.lua/wiki/Client).
+The game table is a methods table of the [client](https://github.com/iiToxicity/rbx.lua/wiki/Client), it allows you to modify your games, and view certain statistics.
 
 **Example**
 ```lua
