@@ -211,6 +211,59 @@ local success, response = client.group.rankUser(123456,"ROBLOX",52); --> Ranks R
 
 ----
 
+### payout(groupId,userId,amount)
+
+| Name | Type |
+|-|-|
+| groupId | string/integer |
+| userId | string/integer |
+| rank | string/integer |
+
+This function uses a one-time payout with group funds to pay the specified user the specified amount.
+
+**Sample**
+```lua
+local success, response = client.group.payout(123456,"ROBLOX",1000); --> Pays ROBLOX 1000 robux if they're in group 123456 and that group has >= 1000 robux
+```
+
+**Returns**: boolean,table or NIL
+
+----
+
+### getSales(groupId)
+
+| Name | Type |
+|-|-|
+| groupId | string/integer |
+
+This function will return a [page](https://github.com/iiToxicity/rbx.lua/wiki/Page) object with the group's sales.
+
+**Sample**
+```lua
+local sales = client.group.getSales(123456); --> Gets the group's sales if authorized
+```
+
+**Returns**: [Page](https://github.com/iiToxicity/rbx.lua/wiki/Page) or nil
+
+----
+
+### getRobuxAmount(groupId)
+
+| Name | Type |
+|-|-|
+| groupId | string/integer |
+
+This function will return the amount of Robux the specified group has.
+
+**Sample**
+```lua
+local success,robux = client.group.getRobuxAmount(123456);
+```
+
+**Returns**: boolean,integer or nil
+
+----
+
 # Non-authorized methods
 
 ### getUsers(groupId)
