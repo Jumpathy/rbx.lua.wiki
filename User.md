@@ -197,6 +197,44 @@ p(friendRequests.getPage()) --> formatted table or a blank table
 
 ---
 
+### getRobuxAmount(void)
+
+This function will return the current user's amount of Robux.
+
+**Sample**
+```lua
+local robux = client.user.getRobuxAmount();
+```
+
+**Returns**: integer
+
+---
+
+### getTransactionHistory(type)
+
+| Name | Type |
+|-|-|
+| type | string |
+
+This function will return the transaction history for the current user in a [page](https://github.com/iiToxicity/rbx.lua/wiki/Page) format.
+
+**Valid types:**
+- Sale
+- Purchase
+- AffiliateSale
+- GroupPayout
+- DevEx
+- AdImpressionPayout
+
+**Sample**
+```lua
+local transactions = client.user.getTransactionHistory("Purchase");
+```
+
+**Returns**: [Page](https://github.com/iiToxicity/rbx.lua/wiki/Page) or nil
+
+---
+
 # Non-authorized methods
 
 ### getUser(userId)
